@@ -4,9 +4,7 @@ An interactive Power BI dashboard that analyzes mobile phone sales across cities
 
 ## Dashboard Preview
 
-![Dashboard Preview](SCREENSHOT_FILE_NAME.png)
-
-📹 [Watch the demo video](mobile_sales_dashboard_video.mp4)
+![Dashboard Preview](Interactive-Sales-Dashboard.png)
 
 ## Key Metrics
 
@@ -28,21 +26,28 @@ An interactive Power BI dashboard that analyzes mobile phone sales across cities
 ## Interactivity
 
 Filter the entire dashboard using slicers for:
+
 - Month
 - Mobile Model
 - Payment Method
 - Brand
 - Day Name
 
+## Dataset
+
+The dataset used in this project is a public mobile sales dataset sourced from Kaggle.
+
+## How to Use
+
+1. Download the `.pbix` file from this repository
+2. Open it in Power BI Desktop
+3. Use the slicers to explore the data
+
 ## Tools Used
 
 - Microsoft Power BI Desktop
-- DAX measures
 - Data modeling and visualization
 
 ## Author
 
-**Malaika Saleem**
-Computer Science Student | Aspiring Data Analyst
-
-[LinkedIn](https://www.linkedin.com/in/malaika-saleem-311030428) | [GitHub](https://github.com/malaika-saleem284)
+**Malaika
